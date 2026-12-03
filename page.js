@@ -61,7 +61,7 @@ async function charger() {
   if (d.fin) FIN = new Date(d.fin);
   document.getElementById('challenge').innerHTML = remplir(d.corps);
   rebours();
-  // jamais de fête autour d'un classement provisoire · « +20 » au retour de Pipedrive n'est pas un point marqué
+  // jamais de fête autour d'un classement provisoire · « +10 » au retour de Pipedrive n'est pas un point marqué
   if (avant && !avantProvisoire && !d.provisoire) {
     const gagnants = Object.entries(d.points || {}).filter(([u, n]) => n > (avant[u] || 0))
       .map(([u, n]) => '+' + (n - (avant[u] || 0)) + ' ' + (P[u] || '?'));
