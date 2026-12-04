@@ -37,6 +37,15 @@ h1, .nom { text-wrap:balance; }
 .arrivee { position:absolute; right:-8px; top:-11px; font-size:1.2rem; }
 @keyframes pousse { from { width:0; } }
 @media (prefers-reduced-motion: reduce) { .trace { animation:none; } }
+.comment { display:grid; gap:10px; }
+.cas2 { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:8px; }
+.cas { display:grid; grid-template-columns:auto 1fr; column-gap:8px; align-items:baseline; background:var(--bg); border-radius:10px; padding:8px 10px; }
+.cas .ico { grid-row:span 2; font-size:1.3rem; } .cas span:last-child { color:var(--doux); font-size:.9rem; }
+.etapes { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+.etapes li { display:flex; gap:10px; align-items:flex-start; } .etapes small { color:var(--doux); font-size:.85rem; }
+.num { flex:none; width:1.6em; height:1.6em; border-radius:50%; background:var(--violet); color:var(--sur-violet); display:grid; place-items:center; font-weight:700; font-size:.85rem; }
+.exemples { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:4px 16px; font-size:.9rem; }
+.exemples ul { list-style:none; margin:0; padding:0; display:grid; gap:3px; align-content:start; } .exemples li { display:flex; gap:8px; align-items:baseline; } .comment .pied { margin:0; font-size:.82rem; color:var(--doux); }
 .fil { list-style:none; margin:0; padding:0; display:grid; gap:6px; font-size:.92rem; }
 .fil li { display:flex; gap:10px; align-items:baseline; } .fil time { font-size:.78rem; color:var(--doux); min-width:7.4em; font-variant-numeric:tabular-nums; }
 .plus { color:var(--ok); font-weight:700; }
